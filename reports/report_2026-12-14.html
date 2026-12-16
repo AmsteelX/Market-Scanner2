@@ -54,7 +54,7 @@ footer { color:var(--muted); font-size:12px; margin-top:28px; line-height:1.75 }
 <header>
   <h1>Market Signal Scanner</h1>
   <div class="sub">หุ้นสหรัฐ · ข้อมูลปิดวันที่ 2026-12-14 ·
-    สแกน 244 ตัว ผ่านตัวกรองสภาพคล่อง 235 ตัว<br>รอบก่อนตลาดเปิด · ราคานอกเวลาเป็นของ pre-market</div>
+    สแกน 244 ตัว ผ่านตัวกรองสภาพคล่อง 235 ตัว<br>รอบนอกเวลาซื้อขาย · ใช้ราคาล่าสุดที่มี</div>
 </header>
 
 <section class="card">
@@ -68,7 +68,7 @@ footer { color:var(--muted); font-size:12px; margin-top:28px; line-height:1.75 }
   </div>
   <div class="note bad">ตลาดอ่อนแอ — breakout ฝั่งซื้อล้มเหลวบ่อย สัญญาณฝั่งชอร์ตมีโอกาสทำงานดีกว่า แต่ตลาดขาลงเด้งแรงและเร็ว ต้องคุมสต็อปเคร่ง</div>
   <div class="note muted">ตัวกรองวันประกาศงบ: ตัดหุ้นที่จะประกาศงบภายใน 5 วันออกแล้ว (0 สัญญาณ)</div>
-  <div class="note muted">ราคานอกเวลาทำการ: ไม่มีตัวไหนขยับเกิน 3% — แผนเทรดในตารางยังใช้ได้</div>
+  <div class="note warn"><b>เตือน gap นอกเวลา (1 ตัว)</b> — ราคาขยับเกิน 3% หลังราคาปิดที่ใช้คำนวณ แผนเทรดของตัวเหล่านี้ต้องคิดใหม่:<br><b>PSA</b> +3.4%</div>
 </section>
 
 <h3 class="side up">▲ ฝั่งซื้อ (Long) <span class="count">20 สัญญาณ</span></h3>
@@ -114,8 +114,8 @@ footer { color:var(--muted); font-size:12px; margin-top:28px; line-height:1.75 }
   <td class="num dn">136.90<span class="sub">-6.2%</span></td>
   <td class="num up">163.96<span class="sub">+12.4%</span></td>
   <td class="num">11</td>
-  <td class="earn muted">งบอีก 58 วัน</td>
-  <td class="ext muted">-0.1%
+  <td class="earn muted">งบอีก 57 วัน</td>
+  <td class="ext muted">-2.9%
     <span class="sub">หลังตลาดปิด</span></td>
 </tr>
 <tr>
@@ -130,9 +130,9 @@ footer { color:var(--muted); font-size:12px; margin-top:28px; line-height:1.75 }
   <td class="num dn">153.14<span class="sub">-4.1%</span></td>
   <td class="num up">172.58<span class="sub">+8.1%</span></td>
   <td class="num">15</td>
-  <td class="earn muted">งบอีก 56 วัน</td>
-  <td class="ext muted">+0.3%
-    <span class="sub">ก่อนเปิดตลาด</span></td>
+  <td class="earn muted">งบอีก 55 วัน</td>
+  <td class="ext muted">-2.9%
+    <span class="sub">หลังตลาดปิด</span></td>
 </tr>
 <tr>
   <td class="tk">AAPL</td>
@@ -146,9 +146,9 @@ footer { color:var(--muted); font-size:12px; margin-top:28px; line-height:1.75 }
   <td class="num dn">321.45<span class="sub">-3.4%</span></td>
   <td class="num up">355.11<span class="sub">+6.7%</span></td>
   <td class="num">8</td>
-  <td class="earn muted">งบอีก 44 วัน</td>
-  <td class="ext muted">-0.3%
-    <span class="sub">ก่อนเปิดตลาด</span></td>
+  <td class="earn muted">งบอีก 43 วัน</td>
+  <td class="ext muted">-1.6%
+    <span class="sub">หลังตลาดปิด</span></td>
 </tr>
 <tr>
   <td class="tk">CB</td>
@@ -162,8 +162,8 @@ footer { color:var(--muted); font-size:12px; margin-top:28px; line-height:1.75 }
   <td class="num dn">345.26<span class="sub">-2.7%</span></td>
   <td class="num up">374.21<span class="sub">+5.4%</span></td>
   <td class="num">10</td>
-  <td class="earn muted">งบอีก 49 วัน</td>
-  <td class="ext muted">+0.2%
+  <td class="earn muted">งบอีก 48 วัน</td>
+  <td class="ext muted">-1.6%
     <span class="sub">หลังตลาดปิด</span></td>
 </tr>
 <tr>
@@ -178,8 +178,8 @@ footer { color:var(--muted); font-size:12px; margin-top:28px; line-height:1.75 }
   <td class="num dn">1,008.15<span class="sub">-2.7%</span></td>
   <td class="num up">1,093.38<span class="sub">+5.5%</span></td>
   <td class="num">3</td>
-  <td class="earn muted">งบอีก 79 วัน</td>
-  <td class="ext muted">-0.1%
+  <td class="earn muted">งบอีก 78 วัน</td>
+  <td class="ext muted">-2.5%
     <span class="sub">หลังตลาดปิด</span></td>
 </tr>
 <tr>
@@ -194,8 +194,8 @@ footer { color:var(--muted); font-size:12px; margin-top:28px; line-height:1.75 }
   <td class="num dn">92.70<span class="sub">-3.3%</span></td>
   <td class="num up">102.27<span class="sub">+6.7%</span></td>
   <td class="num">31</td>
-  <td class="earn muted">งบอีก 45 วัน</td>
-  <td class="ext muted">+0.0%
+  <td class="earn muted">งบอีก 44 วัน</td>
+  <td class="ext muted">-1.2%
     <span class="sub">หลังตลาดปิด</span></td>
 </tr>
 <tr>
@@ -210,8 +210,8 @@ footer { color:var(--muted); font-size:12px; margin-top:28px; line-height:1.75 }
   <td class="num dn">438.58<span class="sub">-4.0%</span></td>
   <td class="num up">493.49<span class="sub">+8.0%</span></td>
   <td class="num">5</td>
-  <td class="earn muted">งบอีก 42 วัน</td>
-  <td class="ext muted">-0.8%
+  <td class="earn muted">งบอีก 41 วัน</td>
+  <td class="ext muted">-2.1%
     <span class="sub">หลังตลาดปิด</span></td>
 </tr>
 <tr>
@@ -226,8 +226,8 @@ footer { color:var(--muted); font-size:12px; margin-top:28px; line-height:1.75 }
   <td class="num dn">212.55<span class="sub">-3.4%</span></td>
   <td class="num up">235.24<span class="sub">+6.9%</span></td>
   <td class="num">13</td>
-  <td class="earn muted">งบอีก 43 วัน</td>
-  <td class="ext muted">-0.0%
+  <td class="earn muted">งบอีก 42 วัน</td>
+  <td class="ext muted">+0.1%
     <span class="sub">หลังตลาดปิด</span></td>
 </tr>
 <tr>
@@ -242,8 +242,8 @@ footer { color:var(--muted); font-size:12px; margin-top:28px; line-height:1.75 }
   <td class="num dn">123.76<span class="sub">-2.3%</span></td>
   <td class="num up">132.45<span class="sub">+4.6%</span></td>
   <td class="num">34</td>
-  <td class="earn muted">งบอีก 56 วัน</td>
-  <td class="ext muted">+0.2%
+  <td class="earn muted">งบอีก 55 วัน</td>
+  <td class="ext muted">-0.9%
     <span class="sub">หลังตลาดปิด</span></td>
 </tr>
 <tr>
@@ -258,8 +258,8 @@ footer { color:var(--muted); font-size:12px; margin-top:28px; line-height:1.75 }
   <td class="num dn">262.19<span class="sub">-4.0%</span></td>
   <td class="num up">294.71<span class="sub">+7.9%</span></td>
   <td class="num">9</td>
-  <td class="earn muted">งบอีก 44 วัน</td>
-  <td class="ext muted">+0.0%
+  <td class="earn muted">งบอีก 43 วัน</td>
+  <td class="ext muted">+0.9%
     <span class="sub">หลังตลาดปิด</span></td>
 </tr>
 <tr>
@@ -274,8 +274,8 @@ footer { color:var(--muted); font-size:12px; margin-top:28px; line-height:1.75 }
   <td class="num dn">395.94<span class="sub">-3.3%</span></td>
   <td class="num up">436.41<span class="sub">+6.6%</span></td>
   <td class="num">7</td>
-  <td class="earn muted">งบอีก 56 วัน</td>
-  <td class="ext muted">-0.2%
+  <td class="earn muted">งบอีก 55 วัน</td>
+  <td class="ext muted">-2.8%
     <span class="sub">หลังตลาดปิด</span></td>
 </tr>
 <tr>
@@ -290,9 +290,9 @@ footer { color:var(--muted); font-size:12px; margin-top:28px; line-height:1.75 }
   <td class="num dn">548.75<span class="sub">-2.3%</span></td>
   <td class="num up">586.65<span class="sub">+4.5%</span></td>
   <td class="num">7</td>
-  <td class="earn muted">งบอีก 76 วัน</td>
-  <td class="ext muted">+0.4%
-    <span class="sub">ก่อนเปิดตลาด</span></td>
+  <td class="earn muted">งบอีก 75 วัน</td>
+  <td class="ext muted">-1.2%
+    <span class="sub">หลังตลาดปิด</span></td>
 </tr>
 <tr>
   <td class="tk">XLP</td>
@@ -307,8 +307,8 @@ footer { color:var(--muted); font-size:12px; margin-top:28px; line-height:1.75 }
   <td class="num up">93.31<span class="sub">+4.8%</span></td>
   <td class="num">46</td>
   <td class="earn muted">ไม่ทราบวันงบ</td>
-  <td class="ext muted">+0.3%
-    <span class="sub">ก่อนเปิดตลาด</span></td>
+  <td class="ext muted">-1.2%
+    <span class="sub">หลังตลาดปิด</span></td>
 </tr>
 <tr>
   <td class="tk">KO</td>
@@ -322,9 +322,9 @@ footer { color:var(--muted); font-size:12px; margin-top:28px; line-height:1.75 }
   <td class="num dn">90.87<span class="sub">-2.7%</span></td>
   <td class="num up">98.54<span class="sub">+5.5%</span></td>
   <td class="num">39</td>
-  <td class="earn muted">งบอีก 56 วัน</td>
-  <td class="ext muted">+0.4%
-    <span class="sub">ก่อนเปิดตลาด</span></td>
+  <td class="earn muted">งบอีก 55 วัน</td>
+  <td class="ext muted">-0.1%
+    <span class="sub">หลังตลาดปิด</span></td>
 </tr>
 <tr>
   <td class="tk">CSX</td>
@@ -338,8 +338,8 @@ footer { color:var(--muted); font-size:12px; margin-top:28px; line-height:1.75 }
   <td class="num dn">46.11<span class="sub">-3.7%</span></td>
   <td class="num up">51.40<span class="sub">+7.4%</span></td>
   <td class="num">56</td>
-  <td class="earn muted">งบอีก 44 วัน</td>
-  <td class="ext muted">+0.4%
+  <td class="earn muted">งบอีก 43 วัน</td>
+  <td class="ext muted">-1.8%
     <span class="sub">หลังตลาดปิด</span></td>
 </tr>
 <tr>
@@ -354,8 +354,8 @@ footer { color:var(--muted); font-size:12px; margin-top:28px; line-height:1.75 }
   <td class="num dn">315.49<span class="sub">-2.8%</span></td>
   <td class="num up">343.00<span class="sub">+5.6%</span></td>
   <td class="num">10</td>
-  <td class="earn muted">งบอีก 58 วัน</td>
-  <td class="ext muted">-0.0%
+  <td class="earn muted">งบอีก 57 วัน</td>
+  <td class="ext warn">+3.4% วิ่งหนีไปแล้ว
     <span class="sub">หลังตลาดปิด</span></td>
 </tr>
 <tr>
@@ -370,8 +370,8 @@ footer { color:var(--muted); font-size:12px; margin-top:28px; line-height:1.75 }
   <td class="num dn">486.84<span class="sub">-2.8%</span></td>
   <td class="num up">528.38<span class="sub">+5.5%</span></td>
   <td class="num">7</td>
-  <td class="earn muted">งบอีก 51 วัน</td>
-  <td class="ext muted">+0.6%
+  <td class="earn muted">งบอีก 50 วัน</td>
+  <td class="ext muted">-2.6%
     <span class="sub">หลังตลาดปิด</span></td>
 </tr>
 <tr>
@@ -386,8 +386,8 @@ footer { color:var(--muted); font-size:12px; margin-top:28px; line-height:1.75 }
   <td class="num dn">232.84<span class="sub">-2.6%</span></td>
   <td class="num up">251.60<span class="sub">+5.2%</span></td>
   <td class="num">15</td>
-  <td class="earn muted">งบอีก 43 วัน</td>
-  <td class="ext muted">+0.1%
+  <td class="earn muted">งบอีก 42 วัน</td>
+  <td class="ext muted">-1.1%
     <span class="sub">หลังตลาดปิด</span></td>
 </tr>
 <tr>
@@ -402,9 +402,9 @@ footer { color:var(--muted); font-size:12px; margin-top:28px; line-height:1.75 }
   <td class="num dn">118.56<span class="sub">-3.3%</span></td>
   <td class="num up">130.68<span class="sub">+6.6%</span></td>
   <td class="num">24</td>
-  <td class="earn muted">งบอีก 65 วัน</td>
-  <td class="ext muted">+0.3%
-    <span class="sub">ก่อนเปิดตลาด</span></td>
+  <td class="earn muted">งบอีก 64 วัน</td>
+  <td class="ext muted">-1.7%
+    <span class="sub">หลังตลาดปิด</span></td>
 </tr>
 <tr>
   <td class="tk">UNP</td>
@@ -418,8 +418,8 @@ footer { color:var(--muted); font-size:12px; margin-top:28px; line-height:1.75 }
   <td class="num dn">274.70<span class="sub">-3.3%</span></td>
   <td class="num up">303.21<span class="sub">+6.7%</span></td>
   <td class="num">10</td>
-  <td class="earn muted">งบอีก 42 วัน</td>
-  <td class="ext muted">-0.1%
+  <td class="earn muted">งบอีก 41 วัน</td>
+  <td class="ext muted">-1.6%
     <span class="sub">หลังตลาดปิด</span></td>
 </tr></tbody>
   </table></div>
@@ -444,8 +444,8 @@ footer { color:var(--muted); font-size:12px; margin-top:28px; line-height:1.75 }
   <td class="num dn">201.77<span class="sub">-4.3%</span></td>
   <td class="num up">176.96<span class="sub">+8.5%</span></td>
   <td class="num">12</td>
-  <td class="earn muted">งบอีก 31 วัน</td>
-  <td class="ext muted">+0.0%
+  <td class="earn muted">งบอีก 30 วัน</td>
+  <td class="ext muted">-1.6%
     <span class="sub">หลังตลาดปิด</span></td>
 </tr>
 <tr>
@@ -460,9 +460,9 @@ footer { color:var(--muted); font-size:12px; margin-top:28px; line-height:1.75 }
   <td class="num dn">45.97<span class="sub">-3.9%</span></td>
   <td class="num up">40.83<span class="sub">+7.7%</span></td>
   <td class="num">58</td>
-  <td class="earn muted">งบอีก 31 วัน</td>
-  <td class="ext muted">+0.7%
-    <span class="sub">ก่อนเปิดตลาด</span></td>
+  <td class="earn muted">งบอีก 30 วัน</td>
+  <td class="ext muted">-0.0%
+    <span class="sub">หลังตลาดปิด</span></td>
 </tr>
 <tr>
   <td class="tk">USB</td>
@@ -476,8 +476,8 @@ footer { color:var(--muted); font-size:12px; margin-top:28px; line-height:1.75 }
   <td class="num dn">53.57<span class="sub">-4.2%</span></td>
   <td class="num up">47.03<span class="sub">+8.5%</span></td>
   <td class="num">45</td>
-  <td class="earn muted">งบอีก 31 วัน</td>
-  <td class="ext muted">+0.0%
+  <td class="earn muted">งบอีก 30 วัน</td>
+  <td class="ext muted">-1.8%
     <span class="sub">หลังตลาดปิด</span></td>
 </tr>
 <tr>
@@ -492,9 +492,9 @@ footer { color:var(--muted); font-size:12px; margin-top:28px; line-height:1.75 }
   <td class="num dn">305.87<span class="sub">-4.0%</span></td>
   <td class="num up">270.53<span class="sub">+8.0%</span></td>
   <td class="num">8</td>
-  <td class="earn muted">งบอีก 30 วัน</td>
-  <td class="ext muted">+0.6%
-    <span class="sub">ก่อนเปิดตลาด</span></td>
+  <td class="earn muted">งบอีก 29 วัน</td>
+  <td class="ext muted">-1.4%
+    <span class="sub">หลังตลาดปิด</span></td>
 </tr>
 <tr>
   <td class="tk">BLK</td>
@@ -508,9 +508,9 @@ footer { color:var(--muted); font-size:12px; margin-top:28px; line-height:1.75 }
   <td class="num dn">1,118.29<span class="sub">-4.3%</span></td>
   <td class="num up">980.19<span class="sub">+8.6%</span></td>
   <td class="num">2</td>
-  <td class="earn muted">งบอีก 30 วัน</td>
-  <td class="ext muted">+0.7%
-    <span class="sub">ก่อนเปิดตลาด</span></td>
+  <td class="earn muted">งบอีก 29 วัน</td>
+  <td class="ext muted">-1.1%
+    <span class="sub">หลังตลาดปิด</span></td>
 </tr></tbody>
   </table></div>
 </section>
@@ -534,9 +534,9 @@ footer { color:var(--muted); font-size:12px; margin-top:28px; line-height:1.75 }
   <td class="num dn">159.38<span class="sub">-5.4%</span></td>
   <td class="num up">134.76<span class="sub">+10.9%</span></td>
   <td class="num">12</td>
-  <td class="earn muted">งบอีก 42 วัน</td>
-  <td class="ext muted">+0.5%
-    <span class="sub">ก่อนเปิดตลาด</span></td>
+  <td class="earn muted">งบอีก 41 วัน</td>
+  <td class="ext muted">-0.8%
+    <span class="sub">หลังตลาดปิด</span></td>
 </tr>
 <tr>
   <td class="tk">AFL</td>
@@ -550,8 +550,8 @@ footer { color:var(--muted); font-size:12px; margin-top:28px; line-height:1.75 }
   <td class="num dn">116.41<span class="sub">-3.8%</span></td>
   <td class="num up">103.75<span class="sub">+7.5%</span></td>
   <td class="num">23</td>
-  <td class="earn muted">งบอีก 50 วัน</td>
-  <td class="ext muted">-0.0%
+  <td class="earn muted">งบอีก 49 วัน</td>
+  <td class="ext muted">+0.7%
     <span class="sub">หลังตลาดปิด</span></td>
 </tr></tbody>
   </table></div>
