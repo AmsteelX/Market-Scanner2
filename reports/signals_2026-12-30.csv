@@ -1,0 +1,3 @@
+﻿side,setup,ticker,score,close,ret1d_%,ret5d_%,ret20d_%,rvol,rsi14,adx14,atr_%,entry,stop,target,rr,shares,earnings,ext_price,ext_chg_%,ext_session,ext_flag,reason
+long,PULLBACK,CROX,29.7,136.71,-3.03,-4.08,-15.63,0.36,29.5,30.1,3.39,136.71,129.76,150.62,2.0,14,งบอีก 43 วัน,136.71,0.0,regular,ok,RSI 29 · %B 0.13 · -4.1% ใน 5 วัน แต่ยังเหนือ SMA200
+long,PULLBACK,XBI,24.8,151.99,-1.76,-2.26,-5.22,0.71,42.1,10.8,2.42,151.99,146.47,163.03,2.0,18,ไม่ทราบวันงบ,151.99,0.0,regular,ok,RSI 42 · %B 0.05 · -2.3% ใน 5 วัน แต่ยังเหนือ SMA200
